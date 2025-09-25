@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+    --color-orangish: #E28625;
+    --color-blueish: #006A71;
+    --color-greenish: #00403E;
+
+
+    --font-sans: "Big Shoulders Display", sans-serif;
+}
